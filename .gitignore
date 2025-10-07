@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated data
+members_*.csv
+members_all.csv
+members_state.json
+
+# Logs
+*.log
+
